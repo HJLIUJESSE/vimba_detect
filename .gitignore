@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# Keep directories traversable so unignored files inside can be tracked
+!*/
+
+# Keep source and docs
+!*.py
+!*.md
+
+# Keep gitignore itself
+!.gitignore
